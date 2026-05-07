@@ -17,6 +17,13 @@ public class BoxResponse   {
         this.message = message;
     }
 
+    public BoxResponse(String message, int width, int height, int area, boolean b) {
+        this.area = height * width;
+        this.width = width;
+        this.height = height;
+        this.message = message;
+    }
+
     public BoxResponse(String message, int width, int height, int area) {
         this.area = height * width;
         this.width = width;
