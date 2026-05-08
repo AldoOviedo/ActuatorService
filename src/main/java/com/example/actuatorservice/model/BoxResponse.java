@@ -3,12 +3,14 @@ package com.example.actuatorservice.model;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @JsonPropertyOrder({"message", "height", "width", "area", "perimeter", "isSquared"})
 @AllArgsConstructor
 @Getter
 @Setter
+@NoArgsConstructor
 public class BoxResponse   {
 
     private String message;

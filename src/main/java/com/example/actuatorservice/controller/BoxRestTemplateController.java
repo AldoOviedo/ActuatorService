@@ -22,7 +22,7 @@ public class BoxRestTemplateController {
    @Autowired
     private RestTemplate restTemplate;
 
-    @PostMapping("/create-box")
+    @PostMapping
     public ResponseEntity<BoxResponse> createBox(@RequestBody Box box) {
 
         logger.info("here is my box sent from CLinet ");
