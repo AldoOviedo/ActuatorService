@@ -18,7 +18,7 @@ public class BoxRestTemplateController {
    @Autowired
     private RestTemplate restTemplate;
 
-    @PostMapping
+    @PostMapping("/create-box")
     public ResponseEntity<BoxResponse> createBox(@RequestBody Box box) {
         if (box.getHeight() <= 0 || box.getWidth() <= 0) {
             return ResponseEntity.status(HttpStatus.BAD_REQUEST)
