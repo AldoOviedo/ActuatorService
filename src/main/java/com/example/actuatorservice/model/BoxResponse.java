@@ -1,15 +1,22 @@
 package com.example.actuatorservice.model;
 
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
 
-@JsonPropertyOrder({"message", "height", "width", "area"})
+@JsonPropertyOrder({"message", "height", "width", "area", "perimeter", "isSquared"})
+@AllArgsConstructor
+@Getter
+@Setter
 public class BoxResponse   {
 
     private String message;
     private int height;
     private int width;
     private int area;
-
+    private int perimeter;
+    private boolean isSquared;
     public BoxResponse( String message, int height, int width) {
         this.area = height * width;
         this.width = width;
@@ -31,35 +38,5 @@ public class BoxResponse   {
         this.message = message;
     }
 
-    public String getMessage() {
-        return message;
-    }
 
-    public int getHeight() {
-        return height;
-    }
-
-    public int getWidth() {
-        return width;
-    }
-
-    public int getArea() {
-        return area;
-    }
-
-    public void setMessage(String message) {
-        this.message = message;
-    }
-
-    public void setHeight(int height) {
-        this.height = height;
-    }
-
-    public void setWidth(int width) {
-        this.width = width;
-    }
-
-    public void setArea(int area) {
-        this.area = area;
-    }
 }
